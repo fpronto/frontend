@@ -1,0 +1,24 @@
+1. As 10 tags HTML distintas que utilizaste:
+header
+nav
+div
+ul
+ol
+li
+main
+footer
+script
+h1
+
+2. As 5 propriedades CSS que apliquei no ficheiro de estilos (main.css):
+font-family
+margin
+padding
+background-color
+color
+
+3. Onde/porquê usei JavaScript:
+Usei JavaScript em dois sítios: taskList.js na página de Projetos, para adicionar, marcar como concluídas e remover tarefas de uma lista sem recarregar a página; e darkMode.js, presente em todas as páginas, para alternar entre modo claro/escuro através de um ícone na navbar e guardar essa preferência no localStorage.
+
+4. Componentes do Bootstrap integrados:
+Integrei o Navbar (menu de navegação responsivo em todas as páginas), o sistema de temas claro/escuro (data-bs-theme), componentes de formulário (input-group, form-control e botões btn/btn-outline-secondary/btn-danger/btn-success) na lista de tarefas, list-group/list-group-numbered nas listas da página de Hobbies, e os Bootstrap Icons no botão de dark mode.

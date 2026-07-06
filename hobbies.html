@@ -4,31 +4,96 @@
 <head>
   <meta charset='utf-8'>
   <meta name='viewport' content='width=device-width, initial-scale=1'>
-  <title>Homepage - Hobbies</title>
+  <title>Homepage - Inicio</title>
   <link rel='stylesheet' href='main.css'>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/dist/css/bootstrap.min.css" rel="stylesheet">
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/dist/js/bootstrap.bundle.min.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 </head>
 
 <body>
   <header>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="hobbies.html">Hobbies</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="projects.html">Projetos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="contacts.html">Contactos</a>
+          </li>
+        </ul>
+        <a href="#" id="darkModeBtn" class="nav-link">
+          <i class="bi bi-moon-stars-fill" id="theme-icon"></i>
+        </a>
+      </div>
 
-    <nav>
-      <ul>
-        <li>Home</li>
-        <li>Hobbies</li>
-        <li>Projetos</li>
-        <li>Contactos</li>
-      </ul>
     </nav>
   </header>
   <main>
-
+    <h1>Hobbies</h1>
+    <p>
+      Como tenho imensos hobbies vou aqui listar quais são e se for possivel coloco sublistas da ordem de gostos dentro
+      delas:
+    </p>
+    <ul class="list-group">
+      <li class="list-group-item">Magia</li>
+      <li class="list-group-item">Jogos de tabuleiro
+        <ol class="list-group list-group-numbered mt-2">
+          <li class="list-group-item">Heat! Pedal to the Metal</li>
+          <li class="list-group-item">Wingspan</li>
+          <li class="list-group-item">Coffee Roaster</li>
+          <li class="list-group-item">Sagrada</li>
+          <li class="list-group-item">Agricola</li>
+        </ol>
+      </li>
+      <li class="list-group-item">Música
+        <ul class="list-group">
+          <li class="list-group-item">Indie Rock</li>
+          <li class="list-group-item">Jazz</li>
+          <li class="list-group-item">Coro Acapella</li>
+        </ul>
+      </li>
+      <li class="list-group-item">Leitura
+        <ul class="list-group">
+          <li class="list-group-item">Dungeon Crawler Carl</li>
+          <li class="list-group-item">1987</li>
+          <li class="list-group-item">Lupin</li>
+        </ul>
+      </li>
+      <li class="list-group-item">Cozinhar
+        <ul class="list-group">
+          <li class="list-group-item">Pão de massa-mãe</li>
+          <li class="list-group-item">Veganismo</li>
+        </ul>
+      </li>
+      <li class="list-group-item">Jardinagem
+        <ul class="list-group">
+          <li class="list-group-item">Bonsai</li>
+          <li class="list-group-item">Suculentas</li>
+        </ul>
+      </li>
+      <li class="list-group-item">Desporto
+        <ul class="list-group">
+          <li class="list-group-item">Bicicleta</li>
+          <li class="list-group-item">Corrida</li>
+        </ul>
+      </li>
+    </ul>
   </main>
   <footer>
-
+    © 2026 Francisco Pronto — <a href="https://github.com/fpronto">GitHub</a> · <a
+      href="https://www.linkedin.com/in/fpronto94/">LinkedIn</a>
   </footer>
-
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  <script src="darkMode.js"></script>
 </body>
 
 </html>
